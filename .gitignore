@@ -1,0 +1,5 @@
+# Compiled program files
+grademate
+grademate.exe
+*.o
+*.out
